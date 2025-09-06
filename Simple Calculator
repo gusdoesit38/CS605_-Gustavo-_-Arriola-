@@ -1,0 +1,53 @@
+def addition(a, b):
+    return a + b
+
+def subtraction(a, b):
+    return a - b
+
+def multiplication(a, b):
+    return a * b
+
+def division(a, b):
+    if b == 0:
+        return "Error: can't divide by 0"
+    return a / b
+
+while True:
+    print("\nWelcome to simple calculator")
+    try:
+        a = float(input("First number: "))
+        b = float(input("Second number: "))
+    except ValueError:
+        print("Invalid input. Please enter numeric values.")
+        continue
+
+    print("Select an operation:")
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+
+    option = input("Enter the operation number: ")
+
+    if option == "1":
+        answer = addition(a, b)
+        print(f"Result: {a} + {b} = {answer}")
+    elif option == "2":
+        answer = subtraction(a, b)
+        print(f"Result: {a} - {b} = {answer}")
+    elif option == "3":
+        answer = multiplication(a, b)
+        print(f"Result: {a} * {b} = {answer}")
+    elif option == "4":
+        answer = division(a, b)
+        if isinstance(answer, str):
+            print(answer)  # error message
+        else:
+            print(f"Result: {a} / {b} = {answer}")
+    else:
+        print("Invalid option. Please select 1, 2, 3, or 4.")
+
+    again = input("Do you want to perform another calculation? (yes/no): ").lower()
+    if again != "yes":
+        print("Goodbye!")
+        break
