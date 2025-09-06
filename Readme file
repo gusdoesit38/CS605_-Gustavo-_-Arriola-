@@ -1,0 +1,6 @@
+The simple calculator is very straight forward and easy to use.
+You will insert the first number you want calculated
+then you will insert the second number you want calculated
+Then you will insert the desired operation from the following: 1.(+) 2.(-) 3.(*) 4.(/)
+you will then get your result and will be asked if you would like to calculate something else. 
+You can enter yes and keep calculating or you can say no and the calculater will then say goodbye.
